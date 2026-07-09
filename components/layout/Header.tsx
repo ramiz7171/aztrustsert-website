@@ -114,12 +114,6 @@ export function Header() {
 
         <div className="hidden items-center gap-3 xl:flex">
           <LanguageSwitcher />
-          <Link
-            href="/client-area"
-            className="rounded-lg border border-primary px-4 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
-          >
-            {t("clientArea")}
-          </Link>
         </div>
 
         {/* Mobile menu button */}
@@ -184,12 +178,6 @@ export function Header() {
                 transition={{ delay: 0.35, duration: 0.3, ease: "easeOut" }}
                 className="mt-6 flex flex-col gap-4 px-3"
               >
-                <Link
-                  href="/client-area"
-                  className="rounded-lg border border-primary px-5 py-3 text-center text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
-                >
-                  {t("clientArea")}
-                </Link>
                 <LanguageSwitcher className="self-center" />
               </motion.div>
             </nav>
