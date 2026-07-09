@@ -60,7 +60,6 @@ export function Footer() {
             <ul className="mt-5 space-y-3 text-sm text-body">
               <li className="flex items-start gap-2.5">
                 <Icon name="mapPin" className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                {/* TODO (client): replace the address placeholder in messages/*.json */}
                 <span>{tc("address")}</span>
               </li>
               <li>

@@ -45,7 +45,6 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const t = await getTranslations({ locale, namespace: "common" });
 
   // JSON-LD Organization schema.
-  // TODO (client): update address once confirmed (see also messages/*.json).
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -57,6 +56,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
       "Testing and certification body for electrical, industrial and telecommunications equipment in the Republic of Azerbaijan.",
     address: {
       "@type": "PostalAddress",
+      streetAddress: "Khagani street 14/16",
       addressLocality: "Baku",
       addressCountry: "AZ",
     },

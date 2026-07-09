@@ -340,7 +340,7 @@
     "info": {
       "title": "Контактная информация",
       "addressLabel": "Адрес",
-      "address": "[ADDRESS_PLACEHOLDER — Баку, Азербайджан]",
+      "address": "ул. Хагани 14/16, Баку, Азербайджан",
       "phoneLabel": "Телефон",
       "emailLabel": "Эл. почта",
       "hoursLabel": "Часы работы",

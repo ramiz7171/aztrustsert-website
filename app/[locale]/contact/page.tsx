@@ -39,7 +39,6 @@ export default async function ContactPage({ params }: PageProps) {
                   </span>
                   <div>
                     <p className="font-semibold text-ink">{t("info.addressLabel")}</p>
-                    {/* TODO (client): replace the address placeholder in messages/*.json */}
                     <p className="mt-1 leading-relaxed text-body">{t("info.address")}</p>
                   </div>
                 </li>
@@ -95,7 +94,7 @@ export default async function ContactPage({ params }: PageProps) {
               {/* Lazy-loaded map centered on Baku */}
               <div className="mt-7 overflow-hidden rounded-xl border border-ink/10">
                 <iframe
-                  src="https://maps.google.com/maps?q=Baku%2C%20Azerbaijan&z=11&output=embed"
+                  src="https://maps.google.com/maps?q=Khagani%20street%2014%2C%20Baku%2C%20Azerbaijan&z=16&output=embed"
                   title={t("info.mapTitle")}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
