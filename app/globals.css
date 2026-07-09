@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@theme {
+  /* "Precision & Trust" palette — never pure black */
+  --color-ink: #0b1220;
+  --color-ink-soft: #111a2e;
+  --color-ink-line: #1e2b47;
+  --color-paper: #f7f9fc;
+  --color-paper-dim: #eef2f8;
+  --color-primary: #2e6fed;
+  --color-primary-deep: #1f55c4;
+  --color-primary-soft: #dfe9fd;
+  --color-teal: #19c6b6;
+  --color-teal-deep: #0e9e91;
+  --color-body: #3c4a63;
+  --color-body-dark: #9fadc9;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-lift: 0 12px 32px -12px rgb(11 18 32 / 0.18);
+  --shadow-lift-dark: 0 16px 40px -16px rgb(0 0 0 / 0.55);
+
+  --animate-grid-pan: grid-pan 24s linear infinite;
+  --animate-pulse-soft: pulse-soft 3.2s ease-in-out infinite;
+
+  @keyframes grid-pan {
+    from {
+      background-position: 0 0;
+    }
+    to {
+      background-position: 64px 64px;
+    }
+  }
+
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 0.35;
+    }
+    50% {
+      opacity: 0.9;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+}
+
+::selection {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* Visible focus for keyboard users */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.dark-section :focus-visible {
+  outline-color: var(--color-teal);
+}
+
+/* Section eyebrow label */
+.eyebrow {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* Fine technical grid backdrop for dark sections */
+.tech-grid {
+  background-image:
+    linear-gradient(to right, rgb(46 111 237 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(46 111 237 / 0.07) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Measurement tick marks (ruler motif) */
+.tick-marks {
+  background-image: repeating-linear-gradient(
+    to right,
+    rgb(46 111 237 / 0.35) 0 1px,
+    transparent 1px 12px
+  );
+  height: 8px;
+}
+
+/* Glass card on dark hero */
+.glass-card {
+  background: rgb(17 26 46 / 0.55);
+  border: 1px solid rgb(46 111 237 / 0.22);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
