@@ -8,7 +8,6 @@ export const site = {
   // TODO: replace with the production domain once connected on Vercel.
   url: "https://aztrustsert.com",
   email: "sabitmammadov@aztrustsert.com",
-  emailSecondary: "info@aztrustsert.com",
   // TODO: confirm phone numbers with the client.
   phoneLandline: "+994 12 490 14 09",
   phoneMobile: "+994 50 399 42 42",

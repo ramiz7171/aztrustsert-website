@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/motion/Reveal";
 import { PageHeader } from "@/components/ui/PageHeader";
-import { ContactForm } from "@/components/contact/ContactForm";
-import { services } from "@/lib/services";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -23,21 +20,14 @@ export default async function ContactPage({ params }: PageProps) {
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "contact" });
-  const ts = await getTranslations({ locale, namespace: "services" });
-
-  const serviceOptions = services.map((s) => ({
-    id: s.id,
-    title: ts(`items.${s.id}.title`),
-  }));
 
   return (
     <>
       <PageHeader eyebrow={t("eyebrow")} title={t("title")} subtitle={t("subtitle")} />
 
-      <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
-          {/* Contact info */}
-          <Reveal>
+      <section className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8">
+        {/* Contact info */}
+        <Reveal>
             <div className="rounded-2xl border border-ink/10 bg-white p-7">
               <h2 className="font-heading text-xl font-semibold text-ink">
                 {t("info.title")}
@@ -88,12 +78,6 @@ export default async function ContactPage({ params }: PageProps) {
                       >
                         {site.email}
                       </a>
-                      <a
-                        href={`mailto:${site.emailSecondary}`}
-                        className="text-body transition-colors hover:text-primary"
-                      >
-                        {site.emailSecondary}
-                      </a>
                     </p>
                   </div>
                 </li>
@@ -119,17 +103,7 @@ export default async function ContactPage({ params }: PageProps) {
                 />
               </div>
             </div>
-          </Reveal>
-
-          {/* Contact form */}
-          <Reveal delay={0.1}>
-            <div className="rounded-2xl border border-ink/10 bg-white p-7">
-              <Suspense fallback={null}>
-                <ContactForm serviceOptions={serviceOptions} />
-              </Suspense>
-            </div>
-          </Reveal>
-        </div>
+        </Reveal>
       </section>
     </>
   );

@@ -21,8 +21,8 @@ export function FooterLanguages() {
           <Link
             href={pathname}
             locale={l}
-            className={`text-sm transition-colors hover:text-white ${
-              l === locale ? "text-teal" : "text-body-dark"
+            className={`text-sm transition-colors hover:text-ink ${
+              l === locale ? "font-semibold text-primary" : "text-body"
             }`}
           >
             {localeNames[l]}

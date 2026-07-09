@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter, Montserrat } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -15,9 +15,10 @@ const inter = Inter({
   display: "swap",
 });
 
-const sora = Sora({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-sora",
+// Heading font must cover Azerbaijani (ə / U+0259); Sora lacks that glyph.
+const montserrat = Montserrat({
+  subsets: ["latin", "latin-ext", "cyrillic"],
+  variable: "--font-montserrat",
   display: "swap",
 });
 
@@ -62,7 +63,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   };
 
   return (
-    <html lang={locale} className={`${inter.variable} ${sora.variable}`}>
+    <html lang={locale} className={`${inter.variable} ${montserrat.variable}`}>
       <body className="flex min-h-screen flex-col">
         <NextIntlClientProvider>
           <a

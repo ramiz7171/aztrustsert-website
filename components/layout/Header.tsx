@@ -24,7 +24,7 @@ function LanguageSwitcher({ className = "" }: { className?: string }) {
 
   return (
     <div
-      className={`flex items-center gap-0.5 rounded-full border border-ink-line p-1 ${className}`}
+      className={`flex items-center gap-0.5 rounded-full border border-ink/15 p-1 ${className}`}
       aria-label={t("switchLanguage")}
     >
       {routing.locales.map((l) => (
@@ -36,7 +36,7 @@ function LanguageSwitcher({ className = "" }: { className?: string }) {
           className={`rounded-full px-2.5 py-1.5 text-xs font-semibold uppercase tracking-wide transition-colors ${
             l === locale
               ? "bg-primary text-white"
-              : "text-body-dark hover:text-white"
+              : "text-body hover:text-ink"
           }`}
         >
           {l}
@@ -81,10 +81,10 @@ export function Header() {
 
   return (
     <header
-      className={`dark-section sticky top-0 z-50 transition-all duration-300 ${
+      className={`sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "border-b border-ink-line bg-ink/85 shadow-lift-dark backdrop-blur-md"
-          : "bg-ink"
+          ? "border-b border-ink/10 bg-white/85 shadow-lift backdrop-blur-md"
+          : "bg-white"
       }`}
     >
       <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
@@ -100,8 +100,8 @@ export function Header() {
               href={item.href}
               className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                 isActive(item.href)
-                  ? "text-white"
-                  : "text-body-dark hover:text-white"
+                  ? "text-ink"
+                  : "text-body hover:text-ink"
               }`}
             >
               {t(item.key)}
@@ -116,7 +116,7 @@ export function Header() {
           <LanguageSwitcher />
           <Link
             href="/client-area"
-            className="rounded-lg border border-primary px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-primary"
+            className="rounded-lg border border-primary px-4 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
           >
             {t("clientArea")}
           </Link>
@@ -128,7 +128,7 @@ export function Header() {
           onClick={() => setMenuOpen(true)}
           aria-label={th("openMenu")}
           aria-expanded={menuOpen}
-          className="flex h-11 w-11 items-center justify-center rounded-lg border border-ink-line text-white xl:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-lg border border-ink/15 text-ink xl:hidden"
         >
           <Icon name="menu" className="h-5 w-5" />
         </button>
@@ -142,7 +142,7 @@ export function Header() {
             animate={{ opacity: 1, y: 0 }}
             exit={reduceMotion ? { opacity: 0 } : { opacity: 0, y: -16 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="dark-section fixed inset-0 z-50 flex flex-col bg-ink xl:hidden"
+            className="fixed inset-0 z-50 flex flex-col bg-white xl:hidden"
           >
             <div className="flex h-[72px] items-center justify-between px-4 sm:px-6">
               <Link href="/" aria-label={th("homeAria")}>
@@ -152,7 +152,7 @@ export function Header() {
                 type="button"
                 onClick={() => setMenuOpen(false)}
                 aria-label={th("closeMenu")}
-                className="flex h-11 w-11 items-center justify-center rounded-lg border border-ink-line text-white"
+                className="flex h-11 w-11 items-center justify-center rounded-lg border border-ink/15 text-ink"
               >
                 <Icon name="x" className="h-5 w-5" />
               </button>
@@ -171,7 +171,7 @@ export function Header() {
                   <Link
                     href={item.href}
                     className={`block rounded-lg px-3 py-3.5 font-heading text-2xl font-semibold ${
-                      isActive(item.href) ? "text-teal" : "text-white"
+                      isActive(item.href) ? "text-primary" : "text-ink"
                     }`}
                   >
                     {t(item.key)}
@@ -186,7 +186,7 @@ export function Header() {
               >
                 <Link
                   href="/client-area"
-                  className="rounded-lg border border-primary px-5 py-3 text-center text-base font-semibold text-white transition-colors hover:bg-primary"
+                  className="rounded-lg border border-primary px-5 py-3 text-center text-base font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
                 >
                   {t("clientArea")}
                 </Link>

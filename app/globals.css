@@ -16,7 +16,9 @@
   --color-body-dark: #9fadc9;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  /* Montserrat covers the Azerbaijani schwa (ə); Sora did not */
+  --font-heading: var(--font-montserrat), var(--font-inter), ui-sans-serif,
+    system-ui, sans-serif;
 
   --shadow-lift: 0 12px 32px -12px rgb(11 18 32 / 0.18);
   --shadow-lift-dark: 0 16px 40px -16px rgb(0 0 0 / 0.55);
@@ -49,7 +51,9 @@ html {
 }
 
 body {
-  background: var(--color-paper);
+  /* Default page backdrop: white fading into light gray */
+  background: linear-gradient(180deg, #ffffff 0%, var(--color-paper-dim) 100%)
+    fixed;
   color: var(--color-ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -73,10 +77,6 @@ h4 {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;
   border-radius: 2px;
-}
-
-.dark-section :focus-visible {
-  outline-color: var(--color-teal);
 }
 
 /* Section eyebrow label */
@@ -106,10 +106,10 @@ h4 {
   height: 8px;
 }
 
-/* Glass card on dark hero */
+/* Glass card on the light hero */
 .glass-card {
-  background: rgb(17 26 46 / 0.55);
-  border: 1px solid rgb(46 111 237 / 0.22);
+  background: rgb(255 255 255 / 0.65);
+  border: 1px solid rgb(46 111 237 / 0.18);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }

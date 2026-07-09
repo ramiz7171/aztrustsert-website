@@ -35,24 +35,24 @@ export default async function ArticlePage({ params }: PageProps) {
 
   return (
     <>
-      <section className="dark-section relative overflow-hidden bg-ink text-white">
+      <section className="relative overflow-hidden bg-gradient-to-b from-white to-paper-dim text-ink">
         <div className="tech-grid absolute inset-0" aria-hidden="true" />
         <div
-          className="absolute inset-0 bg-gradient-to-br from-ink via-ink/75 to-primary-deep/25"
+          className="absolute inset-0 bg-gradient-to-br from-white via-white/75 to-primary-soft/40"
           aria-hidden="true"
         />
         <div className="relative mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
           <Reveal>
             <Link
               href="/articles"
-              className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-teal transition-colors hover:text-white"
+              className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-primary-deep"
             >
               <Icon name="arrowRight" className="h-4 w-4 rotate-180" />
               {t("back")}
             </Link>
             <time
               dateTime={article.date}
-              className="mt-6 inline-flex items-center gap-2 rounded-full border border-teal/40 bg-teal/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-teal"
+              className="mt-6 inline-flex items-center gap-2 rounded-full border border-teal/40 bg-teal/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-teal-deep"
             >
               <Icon name="clock" className="h-3.5 w-3.5" />
               {formatDate(locale, article.date)}

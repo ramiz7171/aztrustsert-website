@@ -54,18 +54,18 @@ export default async function ClientAreaPage({ params }: PageProps) {
         </div>
 
         <Reveal className="mt-14">
-          <div className="dark-section relative overflow-hidden rounded-3xl bg-ink p-10 text-center text-white sm:p-14">
+          <div className="relative overflow-hidden rounded-3xl border border-ink/10 bg-gradient-to-b from-white to-paper-dim p-10 text-center text-ink sm:p-14">
             <div className="tech-grid absolute inset-0" aria-hidden="true" />
             <div className="relative">
-              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-teal/40 bg-teal/10 text-teal">
+              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-teal/40 bg-teal/10 text-teal-deep">
                 <Icon name="lock" className="h-6 w-6" />
               </span>
-              <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-body-dark">
+              <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-body">
                 {t("comingSoon")}
               </p>
               <Link
                 href="/contact"
-                className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-primary-deep hover:shadow-lift-dark"
+                className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-primary-deep hover:shadow-lift"
               >
                 {t("requestAccess")}
                 <Icon name="arrowRight" className="h-4 w-4" />
