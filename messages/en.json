@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "home": {
+      "title": "AZ TRUST SERT — Testing and Certification Body",
+      "description": "Professional testing and certification of electrical, industrial and telecommunications equipment for EMC, radio frequency and safety standards in the Republic of Azerbaijan."
+    },
+    "legislation": {
+      "title": "Legislation | AZ TRUST SERT",
+      "description": "Certification-related legislation of the Republic of Azerbaijan: technical regulation, standardization, conformity assessment, EMC and RF regulations, consumer protection."
+    },
+    "services": {
+      "title": "Our Services | AZ TRUST SERT",
+      "description": "A full range of quality testing and certification services for electrical, industrial and telecommunications equipment — 23 service categories."
+    },
+    "articles": {
+      "title": "Articles | AZ TRUST SERT",
+      "description": "News and articles from AZ TRUST SERT on standardization, testing, certification and industry developments."
+    },
+    "about": {
+      "title": "About Us | AZ TRUST SERT",
+      "description": "AZ TRUST SERT is a testing and certification body specializing in RF, EMC and safety certification of electrical, industrial and telecommunications equipment."
+    },
+    "contact": {
+      "title": "Contact Us | AZ TRUST SERT",
+      "description": "Get in touch with AZ TRUST SERT — request a certification service, ask a question or start your project with us."
+    },
+    "clientArea": {
+      "title": "Client Area | AZ TRUST SERT",
+      "description": "The AZ TRUST SERT client portal gives registered clients access to test reports and certificate status."
+    },
+    "whatIsCertification": {
+      "title": "What Is Certification? | AZ TRUST SERT",
+      "description": "An accessible explanation of certification: what it is, why it matters and how the conformity assessment process works."
+    },
+    "radioProcedure": {
+      "title": "Radio Equipment Certification Procedure | AZ TRUST SERT",
+      "description": "Step-by-step overview of the certification procedure for radio equipment: application, testing, evaluation and certificate issuance."
+    },
+    "serviceCost": {
+      "title": "Cost of the Service and Payment Rules | AZ TRUST SERT",
+      "description": "How the cost of testing and certification services is determined and how payment is arranged at AZ TRUST SERT."
+    },
+    "notFound": {
+      "title": "Page Not Found | AZ TRUST SERT",
+      "description": "The page you are looking for does not exist."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "legislation": "Legislation",
+    "services": "Services",
+    "articles": "Articles",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "clientArea": "Client Area"
+  },
+  "header": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "Switch language",
+    "homeAria": "AZ TRUST SERT — home page",
+    "tagline": "Testing & Certification Body"
+  },
+  "hero": {
+    "eyebrow": "AZ TRUST SERT — Testing and Certification Body",
+    "title": "Professional testing and certification of electrical, industrial and telecommunications equipment",
+    "subtitle": "Conformity assessment for electromagnetic compatibility (EMC), radio frequency (RF) and safety standards in the Republic of Azerbaijan — precise, impartial and on time.",
+    "ctaServices": "Our Services",
+    "ctaContact": "Contact Us",
+    "badgeEmc": "EMC Testing",
+    "badgeRf": "RF Conformity",
+    "badgeSafety": "Safety Standards"
+  },
+  "stats": {
+    "years": "Years of experience",
+    "categories": "Equipment categories tested",
+    "certifications": "Completed certifications"
+  },
+  "home": {
+    "servicesPreview": {
+      "eyebrow": "Our Services",
+      "title": "A full range of quality testing and certification services!",
+      "subtitle": "From mobile devices to radio communication base stations — we test and certify across 23 equipment categories.",
+      "viewAll": "View all services"
+    },
+    "aboutPreview": {
+      "eyebrow": "About Us",
+      "title": "A certification body built on measurement, not marketing",
+      "text": "AZ TRUST SERT organizes its activities in accordance with the legislation of the Republic of Azerbaijan and performs testing and certification of electrical, industrial and telecommunications equipment. Our specialization covers RF certification, EMC certification, safety certification and type approval support.",
+      "link": "Learn more about us"
+    },
+    "usefulInfo": {
+      "eyebrow": "Useful Information",
+      "title": "Advantages of obtaining certificates from AZ TRUST SERT certification body",
+      "advantages": {
+        "a1": "Simplifying the process of exporting goods to and from the country, in line with current legislation.",
+        "a2": "Establishing conditions that allow consumers to select high-quality products.",
+        "a3": "Ensuring the protection of consumers from substandard products.",
+        "a4": "Eliminating administrative liability during state inspections.",
+        "a5": "Facilitating the import and sale of products manufactured by foreign companies."
+      },
+      "cardsTitle": "Learn the essentials",
+      "cards": {
+        "whatIsCert": {
+          "title": "What is certification?",
+          "desc": "A plain-language introduction to conformity assessment and why certificates matter."
+        },
+        "procedure": {
+          "title": "The procedure for certification of radio equipment",
+          "desc": "The full path from application to certificate, step by step."
+        },
+        "cost": {
+          "title": "Cost of the service and payment rules",
+          "desc": "What determines the price of certification and how payment works."
+        }
+      }
+    },
+    "ctaBand": {
+      "title": "Would you like to start a project with us?",
+      "subtitle": "Tell us about your product — we will identify the applicable requirements and propose the shortest path to a certificate.",
+      "callUs": "Call us",
+      "writeUs": "Write to us"
+    },
+    "latestArticles": {
+      "eyebrow": "Latest Articles",
+      "title": "News and insights",
+      "viewAll": "View all articles"
+    }
+  },
+  "services": {
+    "eyebrow": "Our Services",
+    "title": "A full range of quality testing and certification services!",
+    "subtitle": "Search or browse our 23 testing and certification service categories. Every service includes document review, laboratory testing and a formal conformity decision.",
+    "searchPlaceholder": "Search services…",
+    "searchAria": "Search services",
+    "clearSearch": "Clear search",
+    "request": "Request this service",
+    "noResults": "No services match your search.",
+    "resultsCount": "{count, plural, one {# service} other {# services}}",
+    "items": {
+      "mobile": {
+        "title": "Mobile Device Certification and Quality Testing",
+        "desc": "Conformity assessment of smartphones, tablets and other mobile terminals, covering radio parameters, EMC and user safety."
+      },
+      "antenna": {
+        "title": "Antenna Certification and Testing Services",
+        "desc": "Verification of transmitting and receiving antennas, including radiation characteristics and compliance with applicable radio standards."
+      },
+      "ats": {
+        "title": "ATS Equipment Certification for Communication Systems",
+        "desc": "Certification of automatic telephone exchange equipment and related switching infrastructure for reliable operation in public networks."
+      },
+      "electric": {
+        "title": "Electric Device Testing and Certification Services",
+        "desc": "Safety and EMC testing of electrical and industrial devices to confirm compliance with national technical regulations."
+      },
+      "management": {
+        "title": "Management Equipment Certification for Network Devices",
+        "desc": "Assessment of network management and monitoring equipment that controls modern communication infrastructure."
+      },
+      "cable": {
+        "title": "Cable Testing and Certification Services",
+        "desc": "Testing of communication and power cables for transmission characteristics, durability and safety requirements."
+      },
+      "computer": {
+        "title": "Computer Device Certification for Performance and Security",
+        "desc": "Conformity assessment of computers and IT equipment, covering electromagnetic compatibility, safety and dependable performance."
+      },
+      "cooling": {
+        "title": "Cooling Device Certification for Communication Systems",
+        "desc": "Certification of cooling and climate-control equipment that protects telecommunication systems from overheating."
+      },
+      "camera": {
+        "title": "Digital Camera and Accessories Certification",
+        "desc": "Testing of digital cameras and their accessories for electromagnetic compatibility and electrical safety."
+      },
+      "gps": {
+        "title": "GPS Device Certification and Performance Testing",
+        "desc": "Verification of satellite navigation receivers, including sensitivity, positioning accuracy and radio conformity."
+      },
+      "modem": {
+        "title": "Modem Certification and Connectivity Testing",
+        "desc": "Assessment of wired and wireless modems for stable connectivity and compliance with network requirements."
+      },
+      "satellite": {
+        "title": "Satellite Equipment Certification for Communication Systems",
+        "desc": "Certification of satellite terminals and earth station equipment used in communication networks."
+      },
+      "radio": {
+        "title": "Radio Equipment Certification for Transmission Devices",
+        "desc": "Conformity assessment of radio transmitters and transceivers for spectrum use, EMC and operational safety."
+      },
+      "network": {
+        "title": "Network Equipment Certification for Data Transmission",
+        "desc": "Testing of routers, switches and other data transmission equipment for performance and regulatory compliance."
+      },
+      "control": {
+        "title": "Control Device Certification for Communication Systems",
+        "desc": "Certification of control and supervisory devices that keep communication systems running reliably."
+      },
+      "optical": {
+        "title": "Optical Line Equipment Certification and Testing",
+        "desc": "Assessment of optical transmission systems and fiber line equipment for signal quality and safety."
+      },
+      "amplifier": {
+        "title": "Signal Amplifier Certification for Enhanced Communication",
+        "desc": "Testing of signal amplifiers and repeaters for gain characteristics, spurious emissions and electromagnetic compatibility."
+      },
+      "carRf": {
+        "title": "Car Radio Frequency Device Certification",
+        "desc": "Certification of automotive RF devices such as remote keys, telematics units and in-vehicle radio modules."
+      },
+      "radar": {
+        "title": "Radar and Radar Transponder Certification",
+        "desc": "Conformity assessment of radar systems and transponders for frequency use and operational safety."
+      },
+      "module": {
+        "title": "Module Certification for Communication Devices",
+        "desc": "Testing of radio and communication modules integrated into end products, simplifying approval of the final device."
+      },
+      "ipSwitching": {
+        "title": "IP-Based Switching Equipment Certification",
+        "desc": "Certification of IP switching and VoIP infrastructure for interoperability and network compliance."
+      },
+      "radioRelay": {
+        "title": "Analog and Digital Radio Relay Line Certification",
+        "desc": "Assessment of analog and digital radio relay links for transmission quality and spectrum compliance."
+      },
+      "baseStation": {
+        "title": "Radio Communication Base Station Certification",
+        "desc": "Certification of mobile network base stations, covering radiated parameters, EMC and site safety requirements."
+      }
+    }
+  },
+  "legislation": {
+    "eyebrow": "Legislation",
+    "title": "Legal framework of certification in Azerbaijan",
+    "intro": "AZ TRUST SERT operates in accordance with the national legislation of the Republic of Azerbaijan. Conformity assessment, testing and certification are governed by a body of laws and technical regulations covering technical regulation, standardization, accreditation, telecommunications and consumer protection. Below is an overview of the main areas of this legal framework with links to official government portals.",
+    "officialSource": "Official source",
+    "categories": {
+      "c1": {
+        "title": "Technical Regulation",
+        "desc": "National legislation on technical regulation establishes mandatory requirements for products placed on the market — including safety, electromagnetic compatibility and labelling — and defines how compliance with these requirements is demonstrated."
+      },
+      "c2": {
+        "title": "Standardization",
+        "desc": "The legislation on standardization defines how national standards are developed, adopted and applied, and how international and interstate standards are harmonized for use in the Republic of Azerbaijan."
+      },
+      "c3": {
+        "title": "Conformity Assessment and Accreditation",
+        "desc": "Legal acts in this area regulate the activity of conformity assessment bodies and testing laboratories, the national accreditation system and the rules for issuing certificates of conformity."
+      },
+      "c4": {
+        "title": "Telecommunications, EMC and Radio Frequencies",
+        "desc": "Legislation on telecommunications and the use of the radio frequency spectrum sets the technical conditions for radio and telecommunications equipment, including EMC requirements and permitted frequency use."
+      },
+      "c5": {
+        "title": "Consumer Protection",
+        "desc": "Consumer protection legislation safeguards the rights of consumers to safe, high-quality products and defines state supervision over the consumer market."
+      }
+    },
+    "portalsTitle": "Official portals",
+    "portals": {
+      "eqanun": {
+        "title": "e-qanun.az",
+        "desc": "The unified electronic database of legal acts of the Republic of Azerbaijan — the authoritative source for the full texts of laws and technical regulations."
+      },
+      "competition": {
+        "title": "competition.gov.az",
+        "desc": "The official portal of the state authority responsible for antimonopoly policy and supervision of the consumer market, including conformity assessment matters."
+      }
+    },
+    "disclaimer": "For the current wording of any legal act, always consult the official portals above. This page is a general orientation and does not constitute legal advice."
+  },
+  "articles": {
+    "eyebrow": "Articles",
+    "title": "News and insights",
+    "subtitle": "Industry topics, standards and certification practice — explained by the people who test.",
+    "readMore": "Read More",
+    "back": "Back to articles",
+    "minuteRead": "min read"
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "Precision you can rely on",
+    "intro1": "AZ TRUST SERT is a testing and certification body operating in accordance with the legislation of the Republic of Azerbaijan. We perform testing and certification of electrical, industrial and telecommunications equipment, helping manufacturers, importers and operators demonstrate that their products meet applicable requirements.",
+    "intro2": "Our specialization covers radio frequency (RF) certification, electromagnetic compatibility (EMC) certification, safety certification and type approval support. Since [FOUNDING_YEAR_PLACEHOLDER], we have combined qualified personnel, documented procedures and calibrated laboratory equipment to deliver results that authorities and markets can trust.",
+    "intro3": "Impartiality is central to our work: certification decisions are based solely on objective evidence obtained through testing and document review.",
+    "scope": {
+      "eyebrow": "Scope of accreditation",
+      "title": "What we are accredited to do",
+      "bodyCard": {
+        "title": "Scope of Accreditation",
+        "desc": "The formal scope of accreditation of the certification body — the product categories and certification schemes we are authorized to operate.",
+        "action": "View document"
+      },
+      "labCard": {
+        "title": "Scope of Laboratory Accreditation",
+        "desc": "The formal scope of accreditation of the testing laboratory — the test methods and measurement ranges covered.",
+        "action": "View document"
+      },
+      "placeholderNote": "Document placeholders — the official scope documents will be published here."
+    },
+    "certificates": {
+      "eyebrow": "Accreditation Certificates",
+      "title": "Our credentials",
+      "accreditation": "Accreditation Certificate",
+      "laboratory": "Laboratory Accreditation Certificate",
+      "view": "View certificate",
+      "close": "Close",
+      "placeholderNote": "Certificate image placeholders — official documents will be displayed here after client confirmation."
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "From application to certificate",
+      "steps": {
+        "s1": {
+          "title": "Application",
+          "desc": "You submit an application with technical documentation for your product."
+        },
+        "s2": {
+          "title": "Testing",
+          "desc": "Samples are tested in the laboratory against the applicable standards."
+        },
+        "s3": {
+          "title": "Evaluation",
+          "desc": "Test results and documentation are evaluated for conformity."
+        },
+        "s4": {
+          "title": "Certification",
+          "desc": "A certificate of conformity is issued when compliance is confirmed."
+        }
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact Us",
+    "title": "Let's talk about your product",
+    "subtitle": "Request a service, ask for a quotation or simply find out which requirements apply to your equipment.",
+    "info": {
+      "title": "Contact information",
+      "addressLabel": "Address",
+      "address": "[ADDRESS_PLACEHOLDER — Baku, Azerbaijan]",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "hoursLabel": "Working hours",
+      "hours": "Monday – Friday, 09:00 – 18:00",
+      "mapTitle": "AZ TRUST SERT location on the map"
+    },
+    "form": {
+      "title": "Send us a message",
+      "name": "Full name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone",
+      "phonePlaceholder": "+994 …",
+      "service": "Service",
+      "servicePlaceholder": "Select a service (optional)",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your product and what you need…",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "successTitle": "Message sent!",
+      "successText": "Thank you for contacting AZ TRUST SERT. We will get back to you shortly.",
+      "sendAnother": "Send another message",
+      "errorTitle": "Something went wrong",
+      "errorText": "Your message could not be sent. Please try again, or write to us directly at",
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address."
+    }
+  },
+  "clientArea": {
+    "eyebrow": "Client Area",
+    "title": "Your certificates, in one place",
+    "subtitle": "The AZ TRUST SERT client portal gives registered clients secure access to their test reports and the current status of their certificates.",
+    "features": {
+      "f1": {
+        "title": "Test reports",
+        "desc": "Download the test reports issued for your products, whenever you need them."
+      },
+      "f2": {
+        "title": "Certificate status",
+        "desc": "Track the validity and status of your certificates of conformity in real time."
+      },
+      "f3": {
+        "title": "Application progress",
+        "desc": "Follow your certification applications through every stage of the process."
+      }
+    },
+    "comingSoon": "The client portal is currently in preparation. To receive access when it launches — or to obtain your documents in the meantime — please contact us.",
+    "requestAccess": "Request Access"
+  },
+  "infoPages": {
+    "backHome": "Back to home",
+    "whatIsCertification": {
+      "eyebrow": "Useful Information",
+      "title": "What is certification?",
+      "p1": "Certification is a procedure by which an independent third party — a certification body — provides written assurance that a product, process or service conforms to specified requirements. The result of this procedure is a certificate of conformity: a formal document confirming that the product has been assessed and found compliant.",
+      "p2": "Certification differs from a manufacturer's own declaration in one essential way: it is impartial. The certification body has no commercial interest in the product's success and bases its decision exclusively on objective evidence — laboratory test results, technical documentation and, where applicable, production audits.",
+      "s1Title": "Mandatory and voluntary certification",
+      "s1Text": "For certain product groups — including many types of electrical and radio equipment — certification is mandatory before the product may be placed on the market. In other cases, manufacturers pursue voluntary certification to strengthen consumer confidence, meet the requirements of trading partners or gain a competitive edge.",
+      "s2Title": "What a certificate gives you",
+      "s2Text": "A certificate of conformity simplifies import and export procedures, serves as objective proof of compliance during state inspections, protects consumers from substandard products, and signals to the market that quality has been independently verified.",
+      "s3Title": "Who can issue certificates",
+      "s3Text": "Certificates are issued by conformity assessment bodies accredited under the national accreditation system. Accreditation confirms that the body is competent, impartial and operates according to internationally recognized rules.",
+      "cta": "Discuss your certification needs"
+    },
+    "radioProcedure": {
+      "eyebrow": "Useful Information",
+      "title": "The procedure for certification of radio equipment",
+      "intro": "Certification of radio equipment follows a defined sequence of steps. The exact scope of testing depends on the equipment type and applicable standards, but the overall procedure is the same.",
+      "steps": {
+        "s1": {
+          "title": "Application submission",
+          "desc": "The applicant submits a certification application together with technical documentation: product description, specifications, circuit and design documents, user manual and available test reports."
+        },
+        "s2": {
+          "title": "Document review",
+          "desc": "The certification body reviews the documentation, identifies the applicable standards and technical regulations and agrees the scope of testing with the applicant."
+        },
+        "s3": {
+          "title": "Sample testing",
+          "desc": "Product samples are tested in the laboratory: radio frequency parameters, electromagnetic compatibility and electrical safety, depending on the equipment category."
+        },
+        "s4": {
+          "title": "Evaluation of results",
+          "desc": "Test reports and documentation are evaluated against the applicable requirements. If non-conformities are found, the applicant is informed and may correct them."
+        },
+        "s5": {
+          "title": "Certification decision",
+          "desc": "When conformity is confirmed, the certification body takes a positive decision and issues the certificate of conformity."
+        },
+        "s6": {
+          "title": "Surveillance",
+          "desc": "Where the certification scheme requires it, periodic surveillance is performed during the certificate's validity to confirm continued conformity."
+        }
+      },
+      "note": "The required documents and testing scope vary by equipment type. Contact us before applying — we will tell you exactly what your product needs.",
+      "cta": "Start your application"
+    },
+    "serviceCost": {
+      "eyebrow": "Useful Information",
+      "title": "Cost of the service and payment rules",
+      "intro": "The cost of testing and certification is determined individually for each application, because it depends on the product and the scope of work required. We always provide a clear quotation before any work begins.",
+      "s1Title": "What determines the cost",
+      "factors": {
+        "f1": "The type and complexity of the equipment being certified.",
+        "f2": "The number of models and modifications covered by one application.",
+        "f3": "The scope of laboratory testing required by the applicable standards.",
+        "f4": "Whether valid test reports from recognized laboratories already exist and can be taken into account."
+      },
+      "s2Title": "Payment rules",
+      "p1": "After reviewing your application and documentation, we issue a formal quotation and invoice. Payment is made by bank transfer to the details stated in the invoice. Certification work begins once payment is confirmed, unless otherwise agreed in the contract.",
+      "p2": "The certification decision is never conditional on anything other than conformity: payment covers the assessment work itself, not its outcome.",
+      "note": "For an exact quotation for your product, contact us with a short description of the equipment — we respond with pricing and timeline.",
+      "cta": "Request a quotation"
+    }
+  },
+  "footer": {
+    "description": "AZ TRUST SERT is a testing and certification body for electrical, industrial and telecommunications equipment, operating in accordance with the legislation of the Republic of Azerbaijan.",
+    "quickMenu": "Quick Menu",
+    "getInTouch": "Get In Touch",
+    "languages": "Languages",
+    "rights": "Copyright © 2026 AZ TRUST SERT | All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved.",
+    "cta": "Back to home"
+  },
+  "common": {
+    "skipToContent": "Skip to content"
+  }
+}

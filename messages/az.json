@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "home": {
+      "title": "AZ TRUST SERT — Sınaq və Sertifikatlaşdırma Orqanı",
+      "description": "Azərbaycan Respublikasında elektrik, sənaye və telekommunikasiya avadanlıqlarının EMC, radiotezlik və təhlükəsizlik standartları üzrə peşəkar sınağı və sertifikatlaşdırılması."
+    },
+    "legislation": {
+      "title": "Qanunvericilik | AZ TRUST SERT",
+      "description": "Azərbaycan Respublikasının sertifikatlaşdırma ilə bağlı qanunvericiliyi: texniki tənzimləmə, standartlaşdırma, uyğunluğun qiymətləndirilməsi, EMC və RF tənzimləmələri, istehlakçıların müdafiəsi."
+    },
+    "services": {
+      "title": "Xidmətlərimiz | AZ TRUST SERT",
+      "description": "Elektrik, sənaye və telekommunikasiya avadanlıqları üçün keyfiyyətli sınaq və sertifikatlaşdırma xidmətlərinin tam spektri — 23 xidmət kateqoriyası."
+    },
+    "articles": {
+      "title": "Məqalələr | AZ TRUST SERT",
+      "description": "AZ TRUST SERT-dən standartlaşdırma, sınaq, sertifikatlaşdırma və sahə yenilikləri haqqında xəbərlər və məqalələr."
+    },
+    "about": {
+      "title": "Haqqımızda | AZ TRUST SERT",
+      "description": "AZ TRUST SERT elektrik, sənaye və telekommunikasiya avadanlıqlarının RF, EMC və təhlükəsizlik sertifikatlaşdırılması üzrə ixtisaslaşmış sınaq və sertifikatlaşdırma orqanıdır."
+    },
+    "contact": {
+      "title": "Əlaqə | AZ TRUST SERT",
+      "description": "AZ TRUST SERT ilə əlaqə saxlayın — sertifikatlaşdırma xidməti sifariş edin, sual verin və ya layihənizə bizimlə başlayın."
+    },
+    "clientArea": {
+      "title": "Müştəri Kabineti | AZ TRUST SERT",
+      "description": "AZ TRUST SERT müştəri portalı qeydiyyatdan keçmiş müştərilərə sınaq protokollarına və sertifikat statusuna çıxış imkanı verir."
+    },
+    "whatIsCertification": {
+      "title": "Sertifikatlaşdırma nədir? | AZ TRUST SERT",
+      "description": "Sertifikatlaşdırmanın anlaşılan izahı: bu nədir, niyə vacibdir və uyğunluğun qiymətləndirilməsi prosesi necə işləyir."
+    },
+    "radioProcedure": {
+      "title": "Radio avadanlığının sertifikatlaşdırılması proseduru | AZ TRUST SERT",
+      "description": "Radio avadanlığının sertifikatlaşdırılması prosedurunun mərhələli icmalı: müraciət, sınaq, qiymətləndirmə və sertifikatın verilməsi."
+    },
+    "serviceCost": {
+      "title": "Xidmətin dəyəri və ödəniş qaydaları | AZ TRUST SERT",
+      "description": "AZ TRUST SERT-də sınaq və sertifikatlaşdırma xidmətlərinin dəyərinin necə müəyyən edildiyi və ödənişin necə aparıldığı."
+    },
+    "notFound": {
+      "title": "Səhifə tapılmadı | AZ TRUST SERT",
+      "description": "Axtardığınız səhifə mövcud deyil."
+    }
+  },
+  "nav": {
+    "home": "Ana səhifə",
+    "legislation": "Qanunvericilik",
+    "services": "Xidmətlər",
+    "articles": "Məqalələr",
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "clientArea": "Müştəri Kabineti"
+  },
+  "header": {
+    "openMenu": "Menyunu aç",
+    "closeMenu": "Menyunu bağla",
+    "switchLanguage": "Dili dəyiş",
+    "homeAria": "AZ TRUST SERT — ana səhifə",
+    "tagline": "Sınaq və Sertifikatlaşdırma Orqanı"
+  },
+  "hero": {
+    "eyebrow": "AZ TRUST SERT — Sınaq və Sertifikatlaşdırma Orqanı",
+    "title": "Elektrik, sənaye və telekommunikasiya avadanlıqlarının peşəkar sınağı və sertifikatlaşdırılması",
+    "subtitle": "Azərbaycan Respublikasında elektromaqnit uyğunluğu (EMC), radiotezlik (RF) və təhlükəsizlik standartları üzrə uyğunluğun qiymətləndirilməsi — dəqiq, qərəzsiz və vaxtında.",
+    "ctaServices": "Xidmətlərimiz",
+    "ctaContact": "Bizimlə əlaqə",
+    "badgeEmc": "EMC sınaqları",
+    "badgeRf": "RF uyğunluğu",
+    "badgeSafety": "Təhlükəsizlik standartları"
+  },
+  "stats": {
+    "years": "İllik təcrübə",
+    "categories": "Sınaqdan keçirilən avadanlıq kateqoriyası",
+    "certifications": "Tamamlanmış sertifikatlaşdırma"
+  },
+  "home": {
+    "servicesPreview": {
+      "eyebrow": "Xidmətlərimiz",
+      "title": "Keyfiyyətli sınaq və sertifikatlaşdırma xidmətlərinin tam spektri!",
+      "subtitle": "Mobil cihazlardan radiorabitə baza stansiyalarına qədər — 23 avadanlıq kateqoriyası üzrə sınaq və sertifikatlaşdırma aparırıq.",
+      "viewAll": "Bütün xidmətlərə bax"
+    },
+    "aboutPreview": {
+      "eyebrow": "Haqqımızda",
+      "title": "Marketinqə deyil, ölçməyə əsaslanan sertifikatlaşdırma orqanı",
+      "text": "AZ TRUST SERT fəaliyyətini Azərbaycan Respublikasının qanunvericiliyinə uyğun təşkil edir və elektrik, sənaye və telekommunikasiya avadanlıqlarının sınağını və sertifikatlaşdırılmasını həyata keçirir. İxtisaslaşmamız RF sertifikatlaşdırması, EMC sertifikatlaşdırması, təhlükəsizlik sertifikatlaşdırması və tip təsdiqi dəstəyini əhatə edir.",
+      "link": "Haqqımızda ətraflı"
+    },
+    "usefulInfo": {
+      "eyebrow": "Faydalı məlumat",
+      "title": "AZ TRUST SERT sertifikatlaşdırma orqanından sertifikat almağın üstünlükləri",
+      "advantages": {
+        "a1": "Qüvvədə olan qanunvericiliyə uyğun olaraq malların ölkəyə idxalı və ölkədən ixracı prosesinin sadələşdirilməsi.",
+        "a2": "İstehlakçıların yüksək keyfiyyətli məhsulları seçə bilməsi üçün şəraitin yaradılması.",
+        "a3": "İstehlakçıların keyfiyyətsiz məhsullardan qorunmasının təmin edilməsi.",
+        "a4": "Dövlət yoxlamaları zamanı inzibati məsuliyyətin aradan qaldırılması.",
+        "a5": "Xarici şirkətlərin istehsal etdiyi məhsulların idxalının və satışının asanlaşdırılması."
+      },
+      "cardsTitle": "Əsasları öyrənin",
+      "cards": {
+        "whatIsCert": {
+          "title": "Sertifikatlaşdırma nədir?",
+          "desc": "Uyğunluğun qiymətləndirilməsinə sadə dildə giriş və sertifikatların nə üçün vacib olduğu."
+        },
+        "procedure": {
+          "title": "Radio avadanlığının sertifikatlaşdırılması proseduru",
+          "desc": "Müraciətdən sertifikata qədər tam yol, addım-addım."
+        },
+        "cost": {
+          "title": "Xidmətin dəyəri və ödəniş qaydaları",
+          "desc": "Sertifikatlaşdırmanın qiymətini nə müəyyən edir və ödəniş necə aparılır."
+        }
+      }
+    },
+    "ctaBand": {
+      "title": "Bizimlə layihəyə başlamaq istəyirsiniz?",
+      "subtitle": "Məhsulunuz haqqında bizə məlumat verin — tətbiq olunan tələbləri müəyyən edək və sertifikata ən qısa yolu təklif edək.",
+      "callUs": "Bizə zəng edin",
+      "writeUs": "Bizə yazın"
+    },
+    "latestArticles": {
+      "eyebrow": "Son məqalələr",
+      "title": "Xəbərlər və təhlillər",
+      "viewAll": "Bütün məqalələrə bax"
+    }
+  },
+  "services": {
+    "eyebrow": "Xidmətlərimiz",
+    "title": "Keyfiyyətli sınaq və sertifikatlaşdırma xidmətlərinin tam spektri!",
+    "subtitle": "23 sınaq və sertifikatlaşdırma xidməti kateqoriyamız üzrə axtarış edin və ya siyahıya baxın. Hər xidmətə sənədlərin təhlili, laboratoriya sınaqları və rəsmi uyğunluq qərarı daxildir.",
+    "searchPlaceholder": "Xidmətlərdə axtar…",
+    "searchAria": "Xidmətlərdə axtarış",
+    "clearSearch": "Axtarışı təmizlə",
+    "request": "Bu xidməti sifariş et",
+    "noResults": "Axtarışınıza uyğun xidmət tapılmadı.",
+    "resultsCount": "{count, plural, one {# xidmət} other {# xidmət}}",
+    "items": {
+      "mobile": {
+        "title": "Mobil cihazların sertifikatlaşdırılması və keyfiyyət sınağı",
+        "desc": "Smartfonların, planşetlərin və digər mobil terminalların radio parametrləri, EMC və istifadəçi təhlükəsizliyi üzrə uyğunluğunun qiymətləndirilməsi."
+      },
+      "antenna": {
+        "title": "Antenaların sertifikatlaşdırılması və sınaq xidmətləri",
+        "desc": "Ötürücü və qəbuledici antenaların yoxlanılması, o cümlədən şüalanma xarakteristikaları və tətbiq olunan radio standartlarına uyğunluq."
+      },
+      "ats": {
+        "title": "Rabitə sistemləri üçün ATS avadanlığının sertifikatlaşdırılması",
+        "desc": "Avtomat telefon stansiyası avadanlığının və əlaqəli kommutasiya infrastrukturunun ümumi şəbəkələrdə etibarlı işləməsi üçün sertifikatlaşdırılması."
+      },
+      "electric": {
+        "title": "Elektrik cihazlarının sınağı və sertifikatlaşdırılması xidmətləri",
+        "desc": "Elektrik və sənaye cihazlarının milli texniki reqlamentlərə uyğunluğunu təsdiqləmək üçün təhlükəsizlik və EMC sınaqları."
+      },
+      "management": {
+        "title": "Şəbəkə cihazları üçün idarəetmə avadanlığının sertifikatlaşdırılması",
+        "desc": "Müasir rabitə infrastrukturunu idarə edən şəbəkə idarəetmə və monitorinq avadanlığının qiymətləndirilməsi."
+      },
+      "cable": {
+        "title": "Kabellərin sınağı və sertifikatlaşdırılması xidmətləri",
+        "desc": "Rabitə və elektrik kabellərinin ötürmə xarakteristikaları, davamlılıq və təhlükəsizlik tələbləri üzrə sınağı."
+      },
+      "computer": {
+        "title": "Kompüter cihazlarının məhsuldarlıq və təhlükəsizlik üzrə sertifikatlaşdırılması",
+        "desc": "Kompüterlərin və İT avadanlığının elektromaqnit uyğunluğu, təhlükəsizlik və etibarlı iş üzrə uyğunluğunun qiymətləndirilməsi."
+      },
+      "cooling": {
+        "title": "Rabitə sistemləri üçün soyutma cihazlarının sertifikatlaşdırılması",
+        "desc": "Telekommunikasiya sistemlərini həddindən artıq istiləşmədən qoruyan soyutma və iqlim avadanlığının sertifikatlaşdırılması."
+      },
+      "camera": {
+        "title": "Rəqəmsal kameraların və aksesuarların sertifikatlaşdırılması",
+        "desc": "Rəqəmsal kameraların və onların aksesuarlarının elektromaqnit uyğunluğu və elektrik təhlükəsizliyi üzrə sınağı."
+      },
+      "gps": {
+        "title": "GPS cihazlarının sertifikatlaşdırılması və performans sınağı",
+        "desc": "Peyk naviqasiya qəbuledicilərinin yoxlanılması, o cümlədən həssaslıq, mövqe dəqiqliyi və radio uyğunluğu."
+      },
+      "modem": {
+        "title": "Modemlərin sertifikatlaşdırılması və qoşulma sınağı",
+        "desc": "Simli və simsiz modemlərin stabil qoşulma və şəbəkə tələblərinə uyğunluq üzrə qiymətləndirilməsi."
+      },
+      "satellite": {
+        "title": "Rabitə sistemləri üçün peyk avadanlığının sertifikatlaşdırılması",
+        "desc": "Rabitə şəbəkələrində istifadə olunan peyk terminallarının və yer stansiyası avadanlığının sertifikatlaşdırılması."
+      },
+      "radio": {
+        "title": "Ötürücü qurğular üçün radio avadanlığının sertifikatlaşdırılması",
+        "desc": "Radio ötürücülərinin və qəbuledici-ötürücülərin spektrdən istifadə, EMC və istismar təhlükəsizliyi üzrə uyğunluğunun qiymətləndirilməsi."
+      },
+      "network": {
+        "title": "Verilənlərin ötürülməsi üçün şəbəkə avadanlığının sertifikatlaşdırılması",
+        "desc": "Marşrutlaşdırıcıların, kommutatorların və digər verilənlərin ötürülməsi avadanlığının performans və normativ uyğunluq üzrə sınağı."
+      },
+      "control": {
+        "title": "Rabitə sistemləri üçün nəzarət cihazlarının sertifikatlaşdırılması",
+        "desc": "Rabitə sistemlərinin etibarlı işləməsini təmin edən nəzarət və müşahidə cihazlarının sertifikatlaşdırılması."
+      },
+      "optical": {
+        "title": "Optik xətt avadanlığının sertifikatlaşdırılması və sınağı",
+        "desc": "Optik ötürmə sistemlərinin və fiber xətt avadanlığının siqnal keyfiyyəti və təhlükəsizlik üzrə qiymətləndirilməsi."
+      },
+      "amplifier": {
+        "title": "Gücləndirilmiş rabitə üçün siqnal gücləndiricilərinin sertifikatlaşdırılması",
+        "desc": "Siqnal gücləndiricilərinin və təkrarlayıcıların gücləndirmə xarakteristikaları, kənar şüalanmalar və elektromaqnit uyğunluğu üzrə sınağı."
+      },
+      "carRf": {
+        "title": "Avtomobil radiotezlik cihazlarının sertifikatlaşdırılması",
+        "desc": "Məsafədən idarəetmə açarları, telematika blokları və avtomobildaxili radio modulları kimi avtomobil RF cihazlarının sertifikatlaşdırılması."
+      },
+      "radar": {
+        "title": "Radar və radar transponderlərinin sertifikatlaşdırılması",
+        "desc": "Radar sistemlərinin və transponderlərin tezlikdən istifadə və istismar təhlükəsizliyi üzrə uyğunluğunun qiymətləndirilməsi."
+      },
+      "module": {
+        "title": "Rabitə cihazları üçün modulların sertifikatlaşdırılması",
+        "desc": "Son məhsullara inteqrasiya olunan radio və rabitə modullarının sınağı — son cihazın təsdiqini asanlaşdırır."
+      },
+      "ipSwitching": {
+        "title": "IP əsaslı kommutasiya avadanlığının sertifikatlaşdırılması",
+        "desc": "IP kommutasiya və VoIP infrastrukturunun qarşılıqlı uyğunluq və şəbəkə tələblərinə uyğunluq üzrə sertifikatlaşdırılması."
+      },
+      "radioRelay": {
+        "title": "Analoq və rəqəmsal radiorele xətlərinin sertifikatlaşdırılması",
+        "desc": "Analoq və rəqəmsal radiorele xətlərinin ötürmə keyfiyyəti və spektr uyğunluğu üzrə qiymətləndirilməsi."
+      },
+      "baseStation": {
+        "title": "Radiorabitə baza stansiyalarının sertifikatlaşdırılması",
+        "desc": "Mobil şəbəkə baza stansiyalarının şüalanma parametrləri, EMC və sahə təhlükəsizliyi tələbləri üzrə sertifikatlaşdırılması."
+      }
+    }
+  },
+  "legislation": {
+    "eyebrow": "Qanunvericilik",
+    "title": "Azərbaycanda sertifikatlaşdırmanın hüquqi bazası",
+    "intro": "AZ TRUST SERT fəaliyyətini Azərbaycan Respublikasının milli qanunvericiliyinə uyğun həyata keçirir. Uyğunluğun qiymətləndirilməsi, sınaq və sertifikatlaşdırma texniki tənzimləmə, standartlaşdırma, akkreditasiya, telekommunikasiya və istehlakçıların müdafiəsi sahələrini əhatə edən qanunlar və texniki reqlamentlərlə tənzimlənir. Aşağıda bu hüquqi bazanın əsas istiqamətlərinin icmalı və rəsmi dövlət portallarına keçidlər verilir.",
+    "officialSource": "Rəsmi mənbə",
+    "categories": {
+      "c1": {
+        "title": "Texniki tənzimləmə",
+        "desc": "Texniki tənzimləmə üzrə milli qanunvericilik bazara çıxarılan məhsullara məcburi tələbləri — o cümlədən təhlükəsizlik, elektromaqnit uyğunluğu və markalanma üzrə — müəyyən edir və bu tələblərə uyğunluğun necə nümayiş etdirildiyini tənzimləyir."
+      },
+      "c2": {
+        "title": "Standartlaşdırma",
+        "desc": "Standartlaşdırma haqqında qanunvericilik milli standartların necə hazırlandığını, qəbul edildiyini və tətbiq olunduğunu, habelə beynəlxalq və dövlətlərarası standartların Azərbaycan Respublikasında istifadə üçün necə uyğunlaşdırıldığını müəyyən edir."
+      },
+      "c3": {
+        "title": "Uyğunluğun qiymətləndirilməsi və akkreditasiya",
+        "desc": "Bu sahədəki hüquqi aktlar uyğunluğu qiymətləndirən qurumların və sınaq laboratoriyalarının fəaliyyətini, milli akkreditasiya sistemini və uyğunluq sertifikatlarının verilməsi qaydalarını tənzimləyir."
+      },
+      "c4": {
+        "title": "Telekommunikasiya, EMC və radiotezliklər",
+        "desc": "Telekommunikasiya və radiotezlik spektrindən istifadə haqqında qanunvericilik radio və telekommunikasiya avadanlığı üçün texniki şərtləri, o cümlədən EMC tələblərini və icazə verilən tezlik istifadəsini müəyyən edir."
+      },
+      "c5": {
+        "title": "İstehlakçıların müdafiəsi",
+        "desc": "İstehlakçıların hüquqlarının müdafiəsi haqqında qanunvericilik istehlakçıların təhlükəsiz və keyfiyyətli məhsul əldə etmək hüquqlarını qoruyur və istehlak bazarı üzərində dövlət nəzarətini müəyyən edir."
+      }
+    },
+    "portalsTitle": "Rəsmi portallar",
+    "portals": {
+      "eqanun": {
+        "title": "e-qanun.az",
+        "desc": "Azərbaycan Respublikasının hüquqi aktlarının vahid elektron bazası — qanunların və texniki reqlamentlərin tam mətnləri üçün rəsmi mənbə."
+      },
+      "competition": {
+        "title": "competition.gov.az",
+        "desc": "Antiinhisar siyasəti və istehlak bazarına nəzarət, o cümlədən uyğunluğun qiymətləndirilməsi məsələləri üzrə səlahiyyətli dövlət qurumunun rəsmi portalı."
+      }
+    },
+    "disclaimer": "İstənilən hüquqi aktın qüvvədə olan mətni üçün həmişə yuxarıdakı rəsmi portallara müraciət edin. Bu səhifə ümumi istiqamətləndirmə xarakteri daşıyır və hüquqi məsləhət deyil."
+  },
+  "articles": {
+    "eyebrow": "Məqalələr",
+    "title": "Xəbərlər və təhlillər",
+    "subtitle": "Sahə mövzuları, standartlar və sertifikatlaşdırma təcrübəsi — sınaq aparanların dilindən.",
+    "readMore": "Ətraflı oxu",
+    "back": "Məqalələrə qayıt",
+    "minuteRead": "dəq oxunuş"
+  },
+  "about": {
+    "eyebrow": "Haqqımızda",
+    "title": "Etibar edə biləcəyiniz dəqiqlik",
+    "intro1": "AZ TRUST SERT fəaliyyətini Azərbaycan Respublikasının qanunvericiliyinə uyğun həyata keçirən sınaq və sertifikatlaşdırma orqanıdır. Biz elektrik, sənaye və telekommunikasiya avadanlıqlarının sınağını və sertifikatlaşdırılmasını yerinə yetirir, istehsalçılara, idxalçılara və operatorlara məhsullarının tətbiq olunan tələblərə uyğunluğunu nümayiş etdirməkdə kömək edirik.",
+    "intro2": "İxtisaslaşmamız radiotezlik (RF) sertifikatlaşdırmasını, elektromaqnit uyğunluğu (EMC) sertifikatlaşdırmasını, təhlükəsizlik sertifikatlaşdırmasını və tip təsdiqi dəstəyini əhatə edir. [FOUNDING_YEAR_PLACEHOLDER]-ci ildən etibarən ixtisaslı kadrları, sənədləşdirilmiş prosedurları və kalibrlənmiş laboratoriya avadanlığını birləşdirərək dövlət qurumlarının və bazarın etibar edə biləcəyi nəticələr təqdim edirik.",
+    "intro3": "Qərəzsizlik işimizin təməlidir: sertifikatlaşdırma qərarları yalnız sınaq və sənədlərin təhlili yolu ilə əldə edilən obyektiv sübutlara əsaslanır.",
+    "scope": {
+      "eyebrow": "Akkreditasiya sahəsi",
+      "title": "Akkreditə olunduğumuz fəaliyyət sahələri",
+      "bodyCard": {
+        "title": "Akkreditasiya sahəsi",
+        "desc": "Sertifikatlaşdırma orqanının rəsmi akkreditasiya sahəsi — fəaliyyət göstərməyə səlahiyyətli olduğumuz məhsul kateqoriyaları və sertifikatlaşdırma sxemləri.",
+        "action": "Sənədə bax"
+      },
+      "labCard": {
+        "title": "Laboratoriyanın akkreditasiya sahəsi",
+        "desc": "Sınaq laboratoriyasının rəsmi akkreditasiya sahəsi — əhatə olunan sınaq metodları və ölçmə diapazonları.",
+        "action": "Sənədə bax"
+      },
+      "placeholderNote": "Sənəd yertutucuları — rəsmi akkreditasiya sahəsi sənədləri burada dərc olunacaq."
+    },
+    "certificates": {
+      "eyebrow": "Akkreditasiya sertifikatları",
+      "title": "Rəsmi sənədlərimiz",
+      "accreditation": "Akkreditasiya sertifikatı",
+      "laboratory": "Laboratoriyanın akkreditasiya sertifikatı",
+      "view": "Sertifikata bax",
+      "close": "Bağla",
+      "placeholderNote": "Sertifikat şəkilləri üçün yertutucular — rəsmi sənədlər müştəri təsdiqindən sonra burada göstəriləcək."
+    },
+    "process": {
+      "eyebrow": "Necə işləyirik",
+      "title": "Müraciətdən sertifikata qədər",
+      "steps": {
+        "s1": {
+          "title": "Müraciət",
+          "desc": "Məhsulunuz üzrə texniki sənədlərlə birlikdə müraciət təqdim edirsiniz."
+        },
+        "s2": {
+          "title": "Sınaq",
+          "desc": "Nümunələr tətbiq olunan standartlara uyğun laboratoriyada sınaqdan keçirilir."
+        },
+        "s3": {
+          "title": "Qiymətləndirmə",
+          "desc": "Sınaq nəticələri və sənədlər uyğunluq baxımından qiymətləndirilir."
+        },
+        "s4": {
+          "title": "Sertifikatlaşdırma",
+          "desc": "Uyğunluq təsdiqləndikdə uyğunluq sertifikatı verilir."
+        }
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Əlaqə",
+    "title": "Məhsulunuz haqqında danışaq",
+    "subtitle": "Xidmət sifariş edin, qiymət təklifi istəyin və ya sadəcə avadanlığınıza hansı tələblərin tətbiq olunduğunu öyrənin.",
+    "info": {
+      "title": "Əlaqə məlumatları",
+      "addressLabel": "Ünvan",
+      "address": "[ADDRESS_PLACEHOLDER — Bakı, Azərbaycan]",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-poçt",
+      "hoursLabel": "İş saatları",
+      "hours": "Bazar ertəsi – Cümə, 09:00 – 18:00",
+      "mapTitle": "AZ TRUST SERT-in xəritədə yeri"
+    },
+    "form": {
+      "title": "Bizə mesaj göndərin",
+      "name": "Ad, soyad",
+      "namePlaceholder": "Adınız",
+      "email": "E-poçt",
+      "emailPlaceholder": "siz@shirket.com",
+      "phone": "Telefon",
+      "phonePlaceholder": "+994 …",
+      "service": "Xidmət",
+      "servicePlaceholder": "Xidmət seçin (istəyə bağlı)",
+      "message": "Mesaj",
+      "messagePlaceholder": "Məhsulunuz və ehtiyacınız barədə bizə məlumat verin…",
+      "submit": "Mesajı göndər",
+      "sending": "Göndərilir…",
+      "successTitle": "Mesaj göndərildi!",
+      "successText": "AZ TRUST SERT ilə əlaqə saxladığınız üçün təşəkkür edirik. Tezliklə sizinlə əlaqə saxlayacağıq.",
+      "sendAnother": "Yeni mesaj göndər",
+      "errorTitle": "Xəta baş verdi",
+      "errorText": "Mesajınızı göndərmək mümkün olmadı. Zəhmət olmasa yenidən cəhd edin və ya birbaşa bu ünvana yazın:",
+      "required": "Bu xana mütləq doldurulmalıdır.",
+      "invalidEmail": "Zəhmət olmasa düzgün e-poçt ünvanı daxil edin."
+    }
+  },
+  "clientArea": {
+    "eyebrow": "Müştəri Kabineti",
+    "title": "Sertifikatlarınız — bir yerdə",
+    "subtitle": "AZ TRUST SERT müştəri portalı qeydiyyatdan keçmiş müştərilərə sınaq protokollarına və sertifikatlarının cari statusuna təhlükəsiz çıxış imkanı verir.",
+    "features": {
+      "f1": {
+        "title": "Sınaq protokolları",
+        "desc": "Məhsullarınız üzrə verilmiş sınaq protokollarını istənilən vaxt yükləyin."
+      },
+      "f2": {
+        "title": "Sertifikat statusu",
+        "desc": "Uyğunluq sertifikatlarınızın etibarlılığını və statusunu real vaxtda izləyin."
+      },
+      "f3": {
+        "title": "Müraciətin gedişi",
+        "desc": "Sertifikatlaşdırma müraciətlərinizi prosesin hər mərhələsində izləyin."
+      }
+    },
+    "comingSoon": "Müştəri portalı hazırlıq mərhələsindədir. İstifadəyə verildikdə giriş əldə etmək və ya bu müddətdə sənədlərinizi almaq üçün bizimlə əlaqə saxlayın.",
+    "requestAccess": "Giriş tələb et"
+  },
+  "infoPages": {
+    "backHome": "Ana səhifəyə qayıt",
+    "whatIsCertification": {
+      "eyebrow": "Faydalı məlumat",
+      "title": "Sertifikatlaşdırma nədir?",
+      "p1": "Sertifikatlaşdırma müstəqil üçüncü tərəfin — sertifikatlaşdırma orqanının — məhsulun, prosesin və ya xidmətin müəyyən edilmiş tələblərə uyğunluğuna yazılı təminat verdiyi prosedurdur. Bu prosedurun nəticəsi uyğunluq sertifikatıdır: məhsulun qiymətləndirildiyini və uyğun tapıldığını təsdiqləyən rəsmi sənəd.",
+      "p2": "Sertifikatlaşdırma istehsalçının öz bəyannaməsindən bir əsas cəhəti ilə fərqlənir: o, qərəzsizdir. Sertifikatlaşdırma orqanının məhsulun uğurunda kommersiya marağı yoxdur və qərarını yalnız obyektiv sübutlara — laboratoriya sınaqlarının nəticələrinə, texniki sənədlərə və zəruri hallarda istehsalat auditlərinə əsaslandırır.",
+      "s1Title": "Məcburi və könüllü sertifikatlaşdırma",
+      "s1Text": "Müəyyən məhsul qrupları üçün — o cümlədən bir çox elektrik və radio avadanlığı növləri üçün — məhsul bazara çıxarılmazdan əvvəl sertifikatlaşdırma məcburidir. Digər hallarda istehsalçılar istehlakçı etimadını gücləndirmək, ticarət tərəfdaşlarının tələblərinə cavab vermək və ya rəqabət üstünlüyü qazanmaq üçün könüllü sertifikatlaşdırmaya müraciət edirlər.",
+      "s2Title": "Sertifikat sizə nə verir",
+      "s2Text": "Uyğunluq sertifikatı idxal-ixrac prosedurlarını sadələşdirir, dövlət yoxlamaları zamanı uyğunluğun obyektiv sübutu kimi çıxış edir, istehlakçıları keyfiyyətsiz məhsullardan qoruyur və keyfiyyətin müstəqil şəkildə yoxlanıldığını bazara bildirir.",
+      "s3Title": "Sertifikatları kim verə bilər",
+      "s3Text": "Sertifikatlar milli akkreditasiya sistemi çərçivəsində akkreditə olunmuş uyğunluğu qiymətləndirən qurumlar tərəfindən verilir. Akkreditasiya qurumun səriştəli, qərəzsiz olduğunu və beynəlxalq səviyyədə tanınan qaydalara uyğun fəaliyyət göstərdiyini təsdiqləyir.",
+      "cta": "Sertifikatlaşdırma ehtiyaclarınızı müzakirə edin"
+    },
+    "radioProcedure": {
+      "eyebrow": "Faydalı məlumat",
+      "title": "Radio avadanlığının sertifikatlaşdırılması proseduru",
+      "intro": "Radio avadanlığının sertifikatlaşdırılması müəyyən edilmiş mərhələlər ardıcıllığı ilə aparılır. Sınaqların dəqiq həcmi avadanlığın növündən və tətbiq olunan standartlardan asılıdır, lakin ümumi prosedur eynidir.",
+      "steps": {
+        "s1": {
+          "title": "Müraciətin təqdim edilməsi",
+          "desc": "Müraciətçi sertifikatlaşdırma müraciətini texniki sənədlərlə birlikdə təqdim edir: məhsulun təsviri, spesifikasiyalar, sxem və konstruktor sənədləri, istifadəçi təlimatı və mövcud sınaq protokolları."
+        },
+        "s2": {
+          "title": "Sənədlərin təhlili",
+          "desc": "Sertifikatlaşdırma orqanı sənədləri nəzərdən keçirir, tətbiq olunan standartları və texniki reqlamentləri müəyyən edir və sınaqların həcmini müraciətçi ilə razılaşdırır."
+        },
+        "s3": {
+          "title": "Nümunələrin sınağı",
+          "desc": "Məhsul nümunələri laboratoriyada sınaqdan keçirilir: avadanlıq kateqoriyasından asılı olaraq radiotezlik parametrləri, elektromaqnit uyğunluğu və elektrik təhlükəsizliyi."
+        },
+        "s4": {
+          "title": "Nəticələrin qiymətləndirilməsi",
+          "desc": "Sınaq protokolları və sənədlər tətbiq olunan tələblərə uyğun qiymətləndirilir. Uyğunsuzluq aşkar edildikdə müraciətçi məlumatlandırılır və onları aradan qaldıra bilər."
+        },
+        "s5": {
+          "title": "Sertifikatlaşdırma qərarı",
+          "desc": "Uyğunluq təsdiqləndikdə sertifikatlaşdırma orqanı müsbət qərar qəbul edir və uyğunluq sertifikatını verir."
+        },
+        "s6": {
+          "title": "Müşahidə nəzarəti",
+          "desc": "Sertifikatlaşdırma sxemi tələb etdikdə, sertifikatın qüvvədə olduğu müddətdə davamlı uyğunluğu təsdiqləmək üçün dövri nəzarət aparılır."
+        }
+      },
+      "note": "Tələb olunan sənədlər və sınaqların həcmi avadanlığın növünə görə dəyişir. Müraciət etməzdən əvvəl bizimlə əlaqə saxlayın — məhsulunuza konkret nə lazım olduğunu deyək.",
+      "cta": "Müraciətə başlayın"
+    },
+    "serviceCost": {
+      "eyebrow": "Faydalı məlumat",
+      "title": "Xidmətin dəyəri və ödəniş qaydaları",
+      "intro": "Sınaq və sertifikatlaşdırmanın dəyəri hər müraciət üçün fərdi müəyyən edilir, çünki məhsuldan və tələb olunan işlərin həcmindən asılıdır. İşə başlamazdan əvvəl həmişə aydın qiymət təklifi təqdim edirik.",
+      "s1Title": "Dəyəri nə müəyyən edir",
+      "factors": {
+        "f1": "Sertifikatlaşdırılan avadanlığın növü və mürəkkəbliyi.",
+        "f2": "Bir müraciətlə əhatə olunan modellərin və modifikasiyaların sayı.",
+        "f3": "Tətbiq olunan standartların tələb etdiyi laboratoriya sınaqlarının həcmi.",
+        "f4": "Tanınmış laboratoriyaların qüvvədə olan sınaq protokollarının mövcudluğu və nəzərə alına bilməsi."
+      },
+      "s2Title": "Ödəniş qaydaları",
+      "p1": "Müraciətinizi və sənədlərinizi nəzərdən keçirdikdən sonra rəsmi qiymət təklifi və hesab-faktura təqdim edirik. Ödəniş hesab-fakturada göstərilən rekvizitlərə bank köçürməsi ilə aparılır. Müqavilədə başqa hal nəzərdə tutulmayıbsa, sertifikatlaşdırma işləri ödəniş təsdiqləndikdən sonra başlayır.",
+      "p2": "Sertifikatlaşdırma qərarı uyğunluqdan başqa heç nədən asılı deyil: ödəniş qiymətləndirmə işinin özünü əhatə edir, nəticəsini yox.",
+      "note": "Məhsulunuz üçün dəqiq qiymət təklifi almaq üçün avadanlığın qısa təsviri ilə bizə müraciət edin — qiymət və müddətlə cavab verək.",
+      "cta": "Qiymət təklifi istə"
+    }
+  },
+  "footer": {
+    "description": "AZ TRUST SERT — fəaliyyətini Azərbaycan Respublikasının qanunvericiliyinə uyğun həyata keçirən, elektrik, sənaye və telekommunikasiya avadanlıqları üzrə sınaq və sertifikatlaşdırma orqanıdır.",
+    "quickMenu": "Sürətli menyu",
+    "getInTouch": "Bizimlə əlaqə",
+    "languages": "Dillər",
+    "rights": "Copyright © 2026 AZ TRUST SERT | Bütün hüquqlar qorunur."
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "text": "Axtardığınız səhifə mövcud deyil və ya köçürülüb.",
+    "cta": "Ana səhifəyə qayıt"
+  },
+  "common": {
+    "skipToContent": "Məzmuna keç"
+  }
+}
